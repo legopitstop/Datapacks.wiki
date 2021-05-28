@@ -3,5 +3,5 @@ ComingSoon
 ## Features
 - 
 
-## Other
+## Config
 - 
