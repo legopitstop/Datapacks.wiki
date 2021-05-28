@@ -3,7 +3,7 @@ This datapack also adds arms to all armor stands.
 
 ## Features
 - Redstone compatible
-- Armor stands now have
+- Armor stands now have arms
 
 ## Poses 
 | Power | Desc           |
