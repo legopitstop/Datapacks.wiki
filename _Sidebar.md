@@ -1,0 +1,1 @@
+# [Datpacks Wiki](https://github.com/legopitstop/Datapacks/wiki "Go to `Home` page")
