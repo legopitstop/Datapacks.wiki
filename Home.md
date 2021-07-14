@@ -20,6 +20,7 @@ More Coming soon!
 | [LPS Recipe API](LPS-Recipe-API) |
 | [Minecoin](Minecoin) |
 | [More Buckets](More_Buckets) |
+| [More Flower Pots](More_Flower_Pots) |
 | [More Food](More_Food) |
 | [More Music](More_Music) |
 | [More Redstone](More_Redstone) |
