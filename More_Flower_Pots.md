@@ -2,6 +2,3 @@ ComingSoon
 
 ## Features
 - 
-
-## Config
-- 
